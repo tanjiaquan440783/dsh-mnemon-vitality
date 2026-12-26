@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mnemon 鲜度审计",
+    "description": "对 dsh-mnemon 记忆数据的只读鲜度审计：类型化衰减打分、新旧冲突检测、归档建议清单。绝不修改记忆数据。",
+    "detail": "docs/DETAIL.md"
+  }
+}

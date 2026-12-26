@@ -1,0 +1,6 @@
+# Bundle layer for dsh-mnemon-vitality.
+- insert:
+    - id: mnemon-vitality
+      name: dsh-mnemon-vitality
+      config:
+        storageRoot: D:\deeepseek harness\记忆

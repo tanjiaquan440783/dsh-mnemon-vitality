@@ -1,0 +1,33 @@
+{
+  "name": "dsh-mnemon-vitality",
+  "version": "0.1.0",
+  "description": "Read-only vitality audit for dsh-mnemon memory data: type-based decay scores, retrieval-boost awareness, interference detection, and archive suggestions.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5",
+    "@deepseek-ai/cordis": "^4.2.1"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mnemon vitality audit",
+    "description": "Read-only freshness audit for dsh-mnemon data: type-based decay scores, interference detection, and archive suggestions. Never modifies memory data.",
+    "detail": "docs/DETAIL.md"
+  }
+}
